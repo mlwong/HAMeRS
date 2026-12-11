@@ -2692,7 +2692,7 @@ ConvectiveFluxReconstructor::computeConvectiveFluxAndSourceOnPatchShockCapturing
                                 j*interior_dim_0 +
                                 k*interior_dim_0*interior_dim_1;
                             
-                            if (s_y[idx_face_z] > Real(0))
+                            if (s_z[idx_face_z] > Real(0))
                             {
                                 const int idx_midpoint_z =  i +
                                     j*interior_dim_0 +
